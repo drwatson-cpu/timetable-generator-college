@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Login</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR (SAME AS INDEX PAGE) -->
+    <div class="logo-box">
+        <div class="logo">
+            <img src="mits.png" alt="Logo">
+        </div>
+        <div class="name">
+            <h1 class="name1">MADHAV INSTITUTE OF TECHNOLOGY & SCIENCE</h1>
+            <h2 class="name2">GWALIOR (M.P.), INDIA</h2>
+        </div>
+    </div>
+
+    <!-- MAIN SECTION -->
+    <div class="auth-page">
+
+        <!-- PROJECT TITLE BELOW NAVBAR -->
+        <div class="auth-title">
+            <h1>Time Table Management System</h1>
+        </div>
+
+        <!-- AUTHENTICATION BOX -->
+        <div class="auth-box">
+            <h2>Teacher Login</h2>
+
+            <form onsubmit="return authenticate()">
+                <input type="text" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+
+                <p id="error-msg"></p>
+
+                <button type="submit">Login</button>
+            </form>
+        </div>
+
+
+    </div>
+    <script>
+        function authenticate() {
+            // predefined credentials
+            const correctUsername = "teacher123";
+            const correctPassword = "pass123";
+
+            // user input
+            const enteredUsername = document.getElementById("username").value;
+            const enteredPassword = document.getElementById("password").value;
+
+            // error message element
+            const errorMsg = document.getElementById("error-msg");
+
+            // check authentication
+            if (enteredUsername === correctUsername && enteredPassword === correctPassword) {
+                alert("Login successful!");
+                window.location.href = "teacher-selection.html"; // redirect
+                return false;
+            } else {
+                errorMsg.textContent = "Invalid username or password";
+                errorMsg.style.color = "red";
+                return false;
+            }
+        }
+    </script>
+
+</body>
+
+</html>

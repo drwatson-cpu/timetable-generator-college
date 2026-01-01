@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Teacher Selection</title>
+    <link rel="stylesheet" href="teacher-style.css">
+</head>
+<body>
+
+<div class="logo-box">
+    <div class="logo"><img src="mits.png"></div>
+    <div class="name">
+        <h1 class="name1">MADHAV INSTITUTE OF TECHNOLOGY & SCIENCE</h1>
+        <h2 class="name2">GWALIOR (M.P.), INDIA</h2>
+    </div>
+</div>
+
+<form id="timetableForm" onsubmit="submitData(event)">
+    <div class="selection-container">
+
+        <div class="select-card">
+            <h2>Program</h2>
+            <select id="program" onchange="enableBranch()">
+                <option value="">Select Program</option>
+                <option value="B.Tech">B.Tech</option>
+                <option value="M.Tech">M.Tech</option>
+            </select>
+        </div>
+
+        <div class="select-card">
+            <h2>Branch</h2>
+            <select id="branch" onchange="enableSemester()" disabled>
+                <option value="">Select Branch</option>
+                <option value="CSE">CSE</option>
+                <option value="CSD">CSD</option>
+                <option value="IT">IT</option>
+            </select>
+        </div>
+
+        <div class="select-card">
+            <h2>Semester</h2>
+            <select id="semester" onchange="enableSection()" disabled>
+                <option value="">Select Semester</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+            </select>
+        </div>
+
+        <div class="select-card">
+            <h2>Section</h2>
+            <select id="section" onchange="enableSubmit()" disabled>
+                <option value="">Select Section</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+            </select>
+        </div>
+
+    </div>
+
+    <button id="submitBtn" disabled>Proceed to Subject Input</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>

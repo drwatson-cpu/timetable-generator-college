@@ -1,0 +1,165 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Poppins', sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+.logo-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 6%;
+    background: linear-gradient(90deg, #0f4c75, #3282b8);
+    color: white;
+    flex-wrap: wrap;
+}
+
+.logo {
+    flex-shrink: 0;
+}
+
+.logo img {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+}
+
+.name {
+    text-align: center;
+    flex: 1;
+}
+
+.name1 {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.name2 {
+    font-size: 0.85rem;
+    font-weight: 300;
+}
+
+/* ================= FORM WRAPPER ================= */
+#timetableForm {
+    width: 100%;
+    min-height: calc(100vh - 120px);
+    padding: 30px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* ================= SELECTION CONTAINER ================= */
+.selection-container {
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* ================= CARD DESIGN ================= */
+.select-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    padding: 28px 22px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.select-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 25px 55px rgba(0, 0, 0, 0.35);
+}
+
+/* ================= HEADING ================= */
+.select-card h2 {
+    font-size: 1.35rem;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+/* ================= SELECT BOX ================= */
+.select-card select {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: #ffffff;
+    color: #333;
+    cursor: pointer;
+}
+
+.select-card select:disabled {
+    background-color: #ddd;
+    cursor: not-allowed;
+}
+
+/* ================= SUBMIT BUTTON ================= */
+#submitBtn {
+    margin-top: 45px;
+    padding: 15px 45px;
+    font-size: 1.1rem;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#submitBtn:disabled {
+    background: #9fa4a8;
+    cursor: not-allowed;
+}
+
+#submitBtn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 114, 255, 0.4);
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .name1 {
+        font-size: 1.1rem;
+    }
+    .name2 {
+        font-size: 0.75rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .logo-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo img {
+        height: 60px;
+        width: 60px;
+    }
+
+    #submitBtn {
+        width: 100%;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 360px) {
+    .select-card h2 {
+        font-size: 1.1rem;
+    }
+}

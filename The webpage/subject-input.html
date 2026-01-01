@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Subject Input</title>
+    <link rel="stylesheet" href="input.css">
+</head>
+<body>
+
+<div class="logo-box">
+    <div class="logo"><img src="mits.png"></div>
+    <div class="name">
+        <h1 class="name1">MADHAV INSTITUTE OF TECHNOLOGY & SCIENCE</h1>
+        <h2 class="name2">GWALIOR (M.P.), INDIA</h2>
+    </div>
+</div>
+
+<form id="subjectForm">
+
+    <div class="selection-container">
+
+        <div class="select-card">
+            <h2>Subject Name</h2>
+            <select id="subjectName"></select>
+        </div>
+
+        <div class="select-card">
+            <h2>Subject Type</h2>
+            <select id="subjectType">
+                <option value="">Select</option>
+                <option value="THEORY">Theory</option>
+                <option value="LAB">Lab</option>
+            </select>
+        </div>
+
+        <div class="select-card">
+            <h2>Teacher Name</h2>
+            <select id="teacherName">
+                <option value="">Select Teacher</option>
+                <option value="Teacher 1">Teacher 1</option>
+                <option value="Teacher 2">Teacher 2</option>
+                <option value="Teacher 3">Teacher 3</option>
+            </select>
+        </div>
+
+        <div class="select-card">
+            <h2>Duration (per week)</h2>
+            <input type="number" id="duration" min="1" max="6">
+        </div>
+
+        <div class="select-card">
+            <h2>Batch</h2>
+            <select id="batchIndex"></select>
+        </div>
+
+    </div>
+
+    <button id="submitBtn">Add Subject</button>
+    <button id="generateBtn" disabled>Generate Timetable</button>
+
+</form>
+
+<script src="input.js"></script>
+<script src="subject.js"></script>
+</body>
+</html>

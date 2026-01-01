@@ -1,0 +1,274 @@
+/* ---------- GLOBAL RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-image: url("main-bg.jpg");
+    background-size: cover;
+    /* fills screen without distortion */
+    background-position: center;
+    /* keeps image centered */
+    background-repeat: no-repeat;
+}
+
+.teacher,
+.student {
+    text-decoration: none;
+    /* remove underline */
+    display: block;
+}
+
+/* ---------- NAVBAR ---------- */
+.logo-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 6%;
+    height: 15vh;
+    background: linear-gradient(90deg,
+            #0f4c75,
+            #3282b8);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    color: white;
+}
+
+.logo img {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+}
+
+.name1 {
+    color: #ffffff;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.name2 {
+    color: #dbe9f4;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+/* ---------- MAIN SECTION ---------- */
+.login-page {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+        url("login-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 85vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 8%;
+    gap: 40px;
+}
+
+/* ---------- PROJECT TITLE (LOOP ANIMATION) ---------- */
+.projectname h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: white;
+    white-space: nowrap;
+    animation: titleLoop 4s ease-in-out infinite;
+}
+
+/* OPEN → HOLD → CLOSE → HOLD */
+@keyframes titleLoop {
+    0% {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+
+    20% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    70% {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+}
+
+/* ---------- LOGIN BOX ---------- */
+.login-box {
+    width: 380px;
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.login-box:hover {
+    transform: translateY(-5px);
+}
+
+.login-title {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 600;
+    color: #0f4c75;
+}
+
+/* ---------- LOGIN OPTIONS ---------- */
+.log-input {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.teacher,
+.student {
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.teacher {
+    background: #3282b8;
+    color: white;
+}
+
+.student {
+    background: #0f4c75;
+    color: white;
+}
+
+.teacher:hover,
+.student:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+@media (max-width: 900px) {
+    .login-page {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .projectname h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        width: 100%;
+        min-width: 280px;
+    }
+
+    .projectname h1 {
+        font-size: 1.6rem;
+        white-space: normal;
+        animation-duration: 5s;
+    }
+
+    .logo-box {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        text-align: center;
+    }
+}
+
+.auth-page {
+    min-height: 85vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+        url("login-bg.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.auth-title h1 {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.auth-box {
+    background: white;
+    width: 360px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.auth-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0f4c75;
+    font-weight: 600;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+.auth-box input:focus {
+    border-color: #3282b8;
+}
+
+.auth-box button {
+    width: 100%;
+    padding: 12px;
+    background: #0f4c75;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.auth-box button:hover {
+    background: #3282b8;
+}
+
+@media (max-width: 480px) {
+    .auth-box {
+        width: 100%;
+        min-width: 280px;
+    }
+
+    .auth-title h1 {
+        font-size: 1.6rem;
+    }
+}

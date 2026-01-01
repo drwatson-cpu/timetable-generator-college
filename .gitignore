@@ -1,0 +1,13 @@
+# Node
+node_modules/
+
+# Backend data outputs
+backend/data/*.txt
+backend/data/*.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Compiled binaries
+*.exe
